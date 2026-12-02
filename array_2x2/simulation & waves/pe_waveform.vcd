@@ -1,0 +1,78 @@
+$date
+	Thu Sep 24 04:29:06 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_pe $end
+$var wire 8 ! b_out [7:0] $end
+$var wire 32 " acc_out [31:0] $end
+$var wire 8 # a_out [7:0] $end
+$var parameter 32 $ acc_width $end
+$var parameter 64 % clk_period $end
+$var parameter 32 & data_width $end
+$var reg 8 ' a_in [7:0] $end
+$var reg 8 ( b_in [7:0] $end
+$var reg 1 ) clear_acc $end
+$var reg 1 * clk $end
+$var reg 1 + en $end
+$var reg 1 , rst_n $end
+$var integer 32 - checks [31:0] $end
+$var integer 32 . errors [31:0] $end
+$scope module dut $end
+$var wire 8 / a_in [7:0] $end
+$var wire 8 0 a_out [7:0] $end
+$var wire 32 1 acc_out [31:0] $end
+$var wire 8 2 b_in [7:0] $end
+$var wire 8 3 b_out [7:0] $end
+$var wire 1 ) clear_acc $end
+$var wire 1 * clk $end
+$var wire 1 + en $end
+$var wire 1 , rst_n $end
+$var wire 16 4 product [15:0] $end
+$var parameter 32 5 acc_width $end
+$var parameter 32 6 data_width $end
+$var reg 8 7 a_reg [7:0] $end
+$var reg 32 8 acc_reg [31:0] $end
+$var reg 8 9 b_reg [7:0] $end
+$upscope $end
+$scope task check_acc $end
+$upscope $end
+$scope task check_val $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1000 6
+b100000 5
+b1000 &
+b1010 %
+b100000 $
+$end
+#185000
+$dumpvars
+b11101111 9
+b0 8
+b101010 7
+b1111110100110110 4
+b11101111 3
+b11101111 2
+b0 1
+b101010 0
+b101010 /
+b0 .
+b1011 -
+1,
+1+
+1*
+1)
+b11101111 (
+b101010 '
+b101010 #
+b0 "
+b11101111 !
+$end

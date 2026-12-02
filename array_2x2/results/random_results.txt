@@ -1,0 +1,2 @@
+Checked 1000 randomized RTL matrix-multiply trials.
+ PASS -- RTL matches independent NumPy matmul exactly, 0 mismatches across 1000 trials.

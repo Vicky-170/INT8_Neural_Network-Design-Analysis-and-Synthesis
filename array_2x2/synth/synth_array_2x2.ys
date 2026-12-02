@@ -1,0 +1,29 @@
+# =============================================================================
+# synth_array_2x2.ys -- Yosys synthesis script for the 2x2 systolic array
+# =============================================================================
+
+read_verilog -sv rtl/pe.sv rtl/array_2x2.sv
+hierarchy -check -top array_2x2
+
+proc
+opt
+memory
+opt
+fsm
+opt
+
+techmap
+opt
+
+abc -g cmos2
+
+opt_clean
+
+show -format dot -prefix synth/array_2x2 array_2x2
+
+stat
+
+ltp -noff
+
+write_verilog -noattr synth/array_2x2_synth_netlist.v
+
